@@ -1,17 +1,18 @@
 # Paul Cohen
 
-**AI automation engineer · English and Spanish**
+**AI Automation & API Integrations · English and Spanish**
 
-I started in customer support and went on to lead a bilingual team. Today I build AI tools and connect applications with Python, JavaScript and SQL.
+I build integrations and test what happens when an AI reply is wrong or a request arrives twice. I started in bilingual customer support, led a team and now work in AI automation.
 
 [View my résumé](https://paulc.dev/resume.pdf) · [Visit my portfolio](https://paulc.dev/)
 
-## Try my work
+## Try the demos
 
-These demos use a fictional art workshop to show how I test software. You can try them in your browser without signing in.
+These examples use a fictional art workshop and sample replies. You can try them in your browser without signing in.
 
-- [Check a bilingual reply](https://paulc.dev/?scenario=ai-policy#demo) — Switch between English and Spanish, then change a class rule. Does the answer still make sense?
-- [Test a duplicate request](https://paulc.dev/?scenario=duplicate-event#demo) — Try moving a student to pottery twice. Then change the second choice to drawing and see what happens.
+- [Change the policy](https://paulc.dev/?scenario=ai-policy#demo) — Leave the notice at 36 hours. Switch the minimum between 24 and 48 hours.
+- [Simulate a timeout](https://paulc.dev/?scenario=lost-response#demo) — Compare a missing response with confirmation that the request never started.
+- [Repeat an event](https://paulc.dev/?scenario=duplicate-event#demo) — Change the destination while keeping the same event ID.
 
 ## Tools I use
 
