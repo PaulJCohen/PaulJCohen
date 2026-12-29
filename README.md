@@ -8,11 +8,11 @@ I build integrations and test what happens when an AI reply is wrong or a reques
 
 ## Try the demos
 
-These examples use a fictional art workshop and sample replies. You can try them in your browser without signing in.
+Try these three examples with sample data. You don’t need to read any code.
 
-- [Change the policy](https://paulc.dev/?scenario=ai-policy#demo) — Leave the notice at 36 hours. Switch the minimum between 24 and 48 hours.
-- [Simulate a timeout](https://paulc.dev/?scenario=lost-response#demo) — Compare a missing response with confirmation that the request never started.
-- [Repeat an event](https://paulc.dev/?scenario=duplicate-event#demo) — Change the destination while keeping the same event ID.
+- [Did the recording save?](https://paulc.dev/demos/ops.html) — You didn’t get a confirmation. Check for a saved copy before trying again.
+- [Why did a reminder go off at 2 a.m.?](https://paulc.dev/demos/agents.html) — See what three AI assistants missed and test a fix.
+- [One order or two?](https://paulc.dev/demos/flow.html) — A customer ordered by phone and online. Make sure the team only ships once.
 
 ## Tools I use
 
